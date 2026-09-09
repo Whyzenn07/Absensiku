@@ -32,7 +32,7 @@
             <p class="text-blue-200 text-xs mt-0.5">{{ $sesi->kelas->nama }}</p>
         </div>
         <div id="countdown-box"
-             class="bg-white/20 rounded-xl px-3 py-1.5 text-center min-w-[64px]">
+             class="bg-white/20 rounded-xl px-3 py-1.5 text-center min-w-16">
             <p id="countdown" class="text-white font-extrabold text-lg leading-none tracking-tight">
                 {{ gmdate('i:s', $sisaDetik) }}
             </p>

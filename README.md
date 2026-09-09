@@ -1,58 +1,129 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <h1 align="center">📱 AbsensiKu</h1>
+  <p align="center">
+    <strong>Sistem Presensi & Manajemen Absensi Perkuliahan Berbasis QR Code Dinamis & Progressive Web App (PWA)</strong>
+  </p>
+  <p align="center">
+    <a href="https://absensiku-whyzenn07s-projects.vercel.app" target="_blank">
+      <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-ONLINE-success?style=for-the-badge&logo=vercel" alt="Live Demo">
+    </a>
+    <a href="https://github.com/Whyzenn07/Absensiku" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github" alt="GitHub Repo">
+    </a>
+    <a href="https://laravel.com" target="_blank">
+      <img src="https://img.shields.io/badge/Laravel-11.x-FF2D20?style=for-the-badge&logo=laravel" alt="Laravel 11">
+    </a>
+    <a href="https://tailwindcss.com" target="_blank">
+      <img src="https://img.shields.io/badge/TailwindCSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss" alt="Tailwind CSS">
+    </a>
+  </p>
 </p>
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🌐 Akses Online (Live URL)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Aplikasi **AbsensiKu** telah di-deploy dan dapat diakses secara langsung online melalui tautan berikut:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 👉 **[https://absensiku-whyzenn07s-projects.vercel.app](https://absensiku-whyzenn07s-projects.vercel.app)**
 
-## Learning Laravel
+> [!TIP]
+> **Progressive Web App (PWA) Support:**
+> Aplikasi ini dapat diinstal langsung di perangkat smartphone (Android/iOS) atau desktop (Google Chrome / Edge) seperti aplikasi native dengan menekan tombol **"Install App"** pada browser.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🔑 Akun Demo Pengujian
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Gunakan akun berikut untuk mencoba fitur-fitur pada aplikasi:
 
-## Agentic Development
+| Role | Email | Password | Deskripsi Akses |
+| :--- | :--- | :--- | :--- |
+| **Admin / Dosen** | `admin@gmail.com` | `password` | Membuat sesi kelas, generate QR Code absensi dinamis, rekapitulasi kehadiran, kelola data master (prodi, kelas, matakuliah, jadwal). |
+| **Mahasiswa** | `neilsyaputri@student.telkom.ac.id` | `password` | Melakukan scan QR presensi, melihat status kehadiran, dan riwayat absensi perkuliahan. |
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
 
+## ✨ Fitur Unggulan
+
+- ⚡ **QR Code Presensi Dinamis**: Dosen dapat mengaktifkan sesi kelas dengan QR Code berdurasi otomatis (countdown timer) untuk mencegah kecurangan absensi.
+- 📱 **PWA (Progressive Web App)**: Dilengkapi Service Worker, Web App Manifest, dan banner install agar mudah digunakan layaknya aplikasi mobile native.
+- 👥 **Role & Permission Management**: Hak akses terpisah antara Admin/Dosen dan Mahasiswa.
+- 📚 **Manajemen Data Akademik**:
+  - Program Studi (Prodi)
+  - Kelas & Mahasiswa
+  - Mata Kuliah & Dosen Pengampu
+  - Jadwal Perkuliahan
+- 📊 **Rekapitulasi Kehadiran**: Laporan kehadiran mahasiswa per sesi dan per mata kuliah.
+- ☁️ **Serverless & Cloud Deployment**: Konfigurasi serverless siap pakai di Vercel dengan database SQLite terintegrasi dan dukungan MySQL.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Backend**: [Laravel 11](https://laravel.com) (PHP 8.2+)
+- **Frontend**: Blade Templates, [Tailwind CSS v4](https://tailwindcss.com), [Vite](https://vitejs.dev)
+- **Database**: SQLite (Serverless) / MySQL
+- **PWA**: Web App Manifest & Service Worker
+- **Deployment Platform**: [Vercel](https://vercel.com) (Serverless PHP Runtime)
+
+---
+
+## 💻 Panduan Menjalankan di Lokal (Local Development)
+
+Jika ingin menjalankan project ini di komputer lokal:
+
+### 1. Clone Repository
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+git clone https://github.com/Whyzenn07/Absensiku.git
+cd Absensiku
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+### 2. Install Dependensi PHP & Node.js
+```bash
+composer install
+npm install
+```
 
-## Contributing
+### 3. Konfigurasi Environment File
+```bash
+cp .env.example .env
+php artisan key:generate
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 4. Setup Database & Seeder
+```bash
+# Buat file database SQLite jika menggunakan sqlite
+touch database/database.sqlite
 
-## Code of Conduct
+# Jalankan migration dan seed data awal
+php artisan migrate --seed
+# Atau seed cepat untuk SQLite:
+node scripts/seed-sqlite.mjs
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 5. Build Asset Frontend
+```bash
+npm run build
+# Atau untuk mode development:
+npm run dev
+```
 
-## Security Vulnerabilities
+### 6. Jalankan Local Server
+```bash
+php artisan serve
+```
+Akses aplikasi melalui browser di `http://127.0.0.1:8000`.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 👤 Author
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- **Wahyu Argo Mulyo** - [@Whyzenn07](https://github.com/Whyzenn07)
+- Repository: [Whyzenn07/Absensiku](https://github.com/Whyzenn07/Absensiku)
+
+---
+
+## 📄 Lisensi
+
+Proyek ini dilisensikan di bawah [MIT License](LICENSE).
